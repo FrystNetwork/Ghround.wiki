@@ -1,0 +1,33 @@
+# Bienvenidos a la Wiki de Soulcraft
+
+En este pagina se mostrara como instalar el ModPack de prueba del servidor.
+
+## Con Forge
+
+1.- Carga la versión 1.7.10 vanilla de minecraft y cierre el launcher al finalizar
+2.- Descarga el ModPack que lo puedes encontrar en la parte de [<>Code](https://github.com/FrystNetwork/Souldark-ModPack), le haces click en la opción de "Clone or Download" y luego a "Download ZIP"
+
+3.- Extrae los ficheros o archivos del ModPack descargado
+
+4.- Ejecuta el archivo forge ("forge-1.7.10-10.13.4.1614-1.7.10-installer") y seleccionas la opción de "Install Client"
+
+5.- Localiza e ingresa a la carpeta .minecraft (con cualquier de la siguientes opciones)
+ - Presiona la tecla de Windows + R, escribes %appdata%, le das a aceptar, ingresas a la carpeta .minecraft
+ - Vaya a Inicio y en el buscador escribes %appdata%, seleccionas la carpeta "Roaming" , ingresas a la carpeta .minecraft
+
+6.- Arrastra la carpeta "mods" del ModPack dentro de la carpeta .minecraft
+
+Opcional.- Selecciona algunos mods de la carpeta "mods-opcional" estos mods no son requeridos para ingresar al servidor, pero pueden mejorar la experiencia y proporcionar información útil al jugador. Lea el archivo LEEME.txt para más información.
+
+7.- Abra nuevamente su launcher, seleccione la versión de forge que ha instalado (normalmente genera un perfil con la versión actualizada) y luego le da a Play o Jugar.
+
+8.- Después escriba la IP que será publicada en canal #anuncios de [Discord](https://discord.gg/aXxzz6W), en caso del staff en #productividad
+
+[Aquí un tutorial de minecraft](https://www.youtube.com/watch?v=TWrB98gFj4o)
+
+La diferencia es que no hay necesidad de descargar nada más que el ModPack, el Forge esta dentro del modpack, ademas de que en este archivo se arrastra la carpeta "mods" dentro de la carpeta ".minecraft" y los mods que hayas seleccionado de la carpeta "mods-opcional" dentro de la carpeta ".minecraft/mods".
+
+¡Y listo!
+
+
+
