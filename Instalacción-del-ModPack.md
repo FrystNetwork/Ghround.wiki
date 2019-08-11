@@ -29,5 +29,16 @@ La diferencia es que no hay necesidad de descargar nada más que el ModPack, el 
 
 ¡Y listo!
 
+## Con Technic
+
+1.- Descarge e Instale el launcher de [Technic](https://www.technicpack.net/download) de acuerdo a su Plataforma o Sistema Operativo
+
+2.- Una vez abierto el laucher, en el buscador escriba "Souldark" deberá el "Souldark - ModPack" para la versión 1.7.10 con cambios realizados por "LuisGerardo7071"
+
+3.- Dale click a "Install" ubicada en la parte inferior derecha y espere el tiempo necesario.
+
+4.- Una vez finalizado la descarga del ModPack, haga click en "Play" y se irán cargando los mods
+
+¡Y listo!
 
 
