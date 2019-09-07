@@ -1,8 +1,10 @@
-# Bienvenidos a la Wiki de Soulcraft
+# Bienvenidos a la Wiki de Souldark
 
 En este pagina se mostrara como instalar el ModPack de prueba del servidor.
 
-## Con Forge
+## Con Forge 
+
+Método tradicional
 
 1.- Carga la versión 1.7.10 vanilla de minecraft y cierre el launcher al finalizar
 2.- Descarga el ModPack que lo puedes encontrar en la parte de [<>Code](https://github.com/FrystNetwork/Souldark-ModPack), le haces click en la opción de "Clone or Download" y luego a "Download ZIP"
@@ -30,6 +32,8 @@ La diferencia es que no hay necesidad de descargar nada más que el ModPack, el 
 ¡Y listo!
 
 ## Con Technic
+
+Método simple y fácil a unos pocos clicks
 
 1.- Descarge e Instale el launcher de [Technic](https://www.technicpack.net/download) de acuerdo a su Plataforma o Sistema Operativo (Recomendación: Mover el archivo descargado al Escritorio, ya que con el mismo se iniciara al launcher.)
 
