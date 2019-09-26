@@ -8,11 +8,11 @@ Método tradicional
 
 1.- Carga la versión 1.7.10 vanilla de minecraft y cierre el launcher al finalizar
 
-2.- Descarga el ModPack que lo puedes encontrar en la parte de [Code](https://github.com/FrystNetwork/Souldark-ModPack), le haces click en la opción de "Clone or Download" y luego a "Download ZIP"
+2.- Descarga el ModPack, que lo puedes encontrar en la parte de [Code](https://github.com/FrystNetwork/Souldark-ModPack), le haces click en la opción de "Clone or Download" y luego a "Download ZIP"
 
 3.- Extrae los ficheros o archivos del ModPack descargado
 
-4.- Ejecuta el archivo forge ("forge-1.7.10-10.13.4.1614-1.7.10-installer") y seleccionas la opción de "Install Client"
+4.- Ejecuta el archivo descargado de forge ("forge-1.7.10-10.13.4.1614-1.7.10-installer") y seleccionas la opción de "Install Client". Una vez finalizado te saldrá mensaje de que ha sido instalado exitosamente y solo le das a Aceptar.
 
 5.- Localiza e ingresa a la carpeta .minecraft (con cualquier de la siguientes opciones)
  - Presiona la tecla de Windows + R, escribes %appdata%, le das a aceptar, ingresas a la carpeta .minecraft
