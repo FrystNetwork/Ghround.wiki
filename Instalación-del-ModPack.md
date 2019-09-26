@@ -7,6 +7,7 @@ En este pagina se mostrara como instalar el ModPack de prueba del servidor.
 Método tradicional
 
 1.- Carga la versión 1.7.10 vanilla de minecraft y cierre el launcher al finalizar
+
 2.- Descarga el ModPack que lo puedes encontrar en la parte de [<>Code](https://github.com/FrystNetwork/Souldark-ModPack), le haces click en la opción de "Clone or Download" y luego a "Download ZIP"
 
 3.- Extrae los ficheros o archivos del ModPack descargado
