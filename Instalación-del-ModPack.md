@@ -8,7 +8,7 @@ Método tradicional
 
 1.- Carga la versión 1.7.10 vanilla de minecraft y cierre el launcher al finalizar
 
-2.- Descarga el ModPack, que lo puedes encontrar en la parte de [Code](https://github.com/FrystNetwork/Souldark-ModPack), le haces click en la opción de "Clone or Download" y luego a "Download ZIP". También puedes descargarlo por [Mega](https://mega.nz/#!qioCCQaY!Xg7BiQxJ2d10Zg-9mPYHnRlLaXmECrYj4VvgTVRS6zI) o [Dropbox](https://www.dropbox.com/s/slhm1lx7fu6kxdz/Ghround%20ModPack.zip?dl=0)
+2.- Descarga el ModPack, que lo puedes encontrar en la parte de [Code](https://github.com/FrystNetwork/Souldark-ModPack), le haces click en la opción de "Clone or Download" y luego a "Download ZIP". También puedes descargarlo por [Mega](https://mega.nz/#!y7BEDKwa!wRLnuS2H-lypCh9w0_1N8ih80fHy3ami2HRCWDrBJSQ) o [Dropbox](https://www.dropbox.com/s/33jnekaowmy88cw/Ghround%20ModPack.zip?dl=0)
 
 3.- Extrae los ficheros o archivos del ModPack descargado
 
