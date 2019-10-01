@@ -34,9 +34,9 @@ La diferencia es que no hay necesidad de descargar nada más que el ModPack, el 
 
 ## Con Technic
 
-Método simple y fácil a unos pocos clicks
+Método simple y fácil a unos pocos clicks (Solo premium)
 
-1.- Descarge e Instale el launcher de [Technic](https://www.technicpack.net/download) de acuerdo a su Plataforma o Sistema Operativo (Recomendación: Mover el archivo descargado al Escritorio, ya que con el mismo se iniciara al launcher.)
+1.- Descarge e Instale el launcher de [Technic](https://www.technicpack.net/download) de acuerdo a su Plataforma o Sistema Operativo (Recomendación: Mover el archivo descargado al Escritorio o crear un acceso directo, ya que con el mismo se iniciara el launcher.)
 
 2.- Inicie sección con su cuenta de Minecraft
 
