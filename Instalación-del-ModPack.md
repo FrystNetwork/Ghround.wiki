@@ -1,6 +1,6 @@
-# Bienvenidos a la Wiki de Souldark
+# Bienvenidos a la Wiki de Frystcraft
 
-En este pagina se mostrara como instalar el ModPack de prueba del servidor.
+En este pagina se mostrara como instalar el ModPack de prueba para el Servidor de Mods "Ghround".
 
 ## Con Forge 
 
