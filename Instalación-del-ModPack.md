@@ -10,7 +10,7 @@ Método tradicional
 
 2.- Descarga el ModPack, que lo puedes encontrar en la parte de [Code](https://github.com/FrystNetwork/Souldark-ModPack), le haces click en la opción de "Clone or Download" y luego a "Download ZIP". También puedes descargarlo por [Mega](https://mega.nz/#!y7BEDKwa!wRLnuS2H-lypCh9w0_1N8ih80fHy3ami2HRCWDrBJSQ) o [Dropbox](https://www.dropbox.com/s/33jnekaowmy88cw/Ghround%20ModPack.zip?dl=0)
 
-3.- Extrae los ficheros o archivos del ModPack descargado
+3.- Extrae los ficheros o archivos del ModPack descargado en una carpeta.
 
 4.- Ejecuta el archivo descargado de forge ("forge-1.7.10-10.13.4.1614-1.7.10-installer") y seleccionas la opción de "Install Client". Una vez finalizado te saldrá mensaje de que ha sido instalado exitosamente y solo le das a Aceptar.
 
