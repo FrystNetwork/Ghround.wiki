@@ -2,6 +2,9 @@
 
 En este pagina se mostrara como instalar el ModPack de prueba para el Servidor de Mods "Ghround".
 
+IP: frystcraft.com:25575
+Más información sobre el servidor en el [Foro](https://foro.frystcraft.com/viewtopic.php?f=6&t=26)
+
 ## Con Forge 
 
 Método tradicional
