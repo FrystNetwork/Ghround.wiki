@@ -6,11 +6,16 @@ El servidor de Ghround cuenta con una variedad de contenido, para una mejor expe
 
 Existen diversos canales que nos permitirá hablar con otros usuario, cada uno con una diferente función.
 
-_/privado:_ Hablar con los usuarios cercanos (en un radio 120 bloques)
+_/privado:_ Hablar con los usuarios cercanos (en un radio 120 bloques).
+
 _/publico :_ Hablar con todo el mundo. (usar adecuadamente).
+
 _/comercio <mensaje>:_ Todo lo relacionando a tiendas, compra o venta de objetos, intercambios de items.
+
 _/pc:_ Hablar con los usuarios de una party.
+
 _/msg <usuario> <mensaje>:_ Mandar un mensaje privado a un usuario.
+
 _/r <mensaje>:_ Responder al último mensaje recibido o enviado.
 
 
