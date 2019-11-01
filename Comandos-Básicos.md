@@ -3,13 +3,14 @@ El servidor de Ghround cuenta con una variedad de contenido, para una mejor expe
 
 
 **Canales de comunicación**
+
 Existen diversos canales que nos permitirá hablar con otros usuario, cada uno con una diferente función.
 
 _/privado:_ Hablar con los usuarios cercanos (en un radio 120 bloques)
-_/publico :_ Hablar con todo el mundo. (usar adecuadamente)
+_/publico :_ Hablar con todo el mundo. (usar adecuadamente).
 _/comercio <mensaje>:_ Todo lo relacionando a tiendas, compra o venta de objetos, intercambios de items.
-_/pc:_ Hablar con los usuarios de una party
-_/msg <usuario> <mensaje>:_ Mandar un mensaje privado a un usuario
+_/pc:_ Hablar con los usuarios de una party.
+_/msg <usuario> <mensaje>:_ Mandar un mensaje privado a un usuario.
 _/r <mensaje>:_ Responder al último mensaje recibido o enviado.
 
 
@@ -33,9 +34,9 @@ _/correo eliminar :_ Eliminar todos los correo recibidos
 **Comandos de Tele-Transportación**
 Comandos que nos permite ir a diversos puntos, lugares o zonas en especifico o aleatorio.
 
-_/spawn :_ Ir al Spawn
-_/warp <nombre>:_ Permite ir tele-transportarse a una warp
-_/res rtp :_ Permite transportarte a un lugar aleatorio, tiene un costo de 1 nexo (usar con precaución)
+_/spawn :_ Ir al Spawn.
+_/warp <nombre>:_ Permite ir tele-transportarse a una warp.
+_/res rtp :_ Permite transportarte a un lugar aleatorio, tiene un costo de 1 nexo (usar con precaución).
 
 
 
