@@ -2,7 +2,7 @@ El servidor de Ghround cuenta con una variedad de contenido, para una mejor expe
 
 
 
-**Canales de comunicación**
+## **Canales de comunicación**
 
 Existen diversos canales que nos permitirá hablar con otros usuario, cada uno con una diferente función.
 
@@ -20,13 +20,13 @@ _/r <mensaje>:_ Responder al último mensaje recibido o enviado.
 
 
 
-**Comandos de Ayuda:**
+##**Comandos de Ayuda:**
 
 _/helpop <motivo> :_ Solicitar ayuda al Staff, es importante mencionar el motivo o la duda. Una vez contacte a un staff, comuníquese mediante /msg, /r, /privado.
 
 
 
-**Correo**
+##**Correo**
 
 Permite mandar un mensaje a un usuario, no es necesario que este conectado. Los mensajes se van almacenando, permitiendo leerlo en cualquier momento.
 
@@ -38,7 +38,7 @@ _/correo eliminar :_ Eliminar todos los correo recibidos
 
 
 
-**Comandos de Tele-Transportación**
+##**Comandos de Tele-Transportación**
 Comandos que nos permite ir a diversos puntos, lugares o zonas en especifico o aleatorio.
 
 _/spawn :_ Ir al Spawn.
@@ -49,7 +49,7 @@ _/res rtp :_ Permite transportarte a un lugar aleatorio, tiene un costo de 1 nex
 
 
 
-**Comandos de Protección**
+##**Comandos de Protección**
 El servidor survival del servidor es libre, siendo el único limite tu imaginación, para ello objetos tales como Cofres (principalmente), hornos, entre otros objetos. Algunos se protegen automáticamente, mientras que otros es necesario usar un comando.
 
 _/res :_ 
@@ -58,7 +58,7 @@ Recomendación: Pon tus objetos de alto valor en un lugar seguro, aunque se cuen
 
 
 
-**Otros comandos**
+##**Otros comandos**
 
 _/hat :_ Usa el item en mano como sombrero.
 
