@@ -1,8 +1,11 @@
 Después de un largo tiempo de trabajo, por fin se ha logrado obtener unos avances significativos relacionados a un servidor de Mods (anteriormente sugerido). Ahora podran entrar al servidor que actualmente esta en Modo de Prueba.
 
 ## Ghround (Survival 1.7.10 con Mods)
+
 **Instalación y ModPack :** https://github.com/FrystNetwork/Souldar ... el-ModPack
+
 **IP:** frystcraft.com:25575
+
 **Instalador:** Próximamente (quizás)
 
 ## Actividades realizadas
@@ -22,15 +25,15 @@ Actualmente, de las múltiples pruebas realizadas, solo se han logrado obtener l
 
 ## Información adicional
 
-¿Se reiniciara el servidor? ¿Nuestro progreso que hagamos en el servidor de mods se perderá?
+**¿Se reiniciara el servidor? ¿Nuestro progreso que hagamos en el servidor de mods se perderá?**
 
 Es muy probable que se realice un reinicio, pero eso no significa que se pierda todo. Con su ayuda/colaboración dudo que sea un reinicio total, es decir puede ser posible que se salven/pasen/conserve ciertos progresos o cosas. Esto dependerá de los resultados que se obtengan, el progreso que se observe y claro, que ocurra al pasar las cosas. Incluso existe la posibilidad que no haya un reinicio y ese mapa en el que juegan sea el definitivo.
 
-¿Como se juega? ¿Cuales son los comandos? ¿Que modalidad es? ¡Que alguien me explique!
+**¿Como se juega? ¿Cuales son los comandos? ¿Que modalidad es? ¡Que alguien me explique!**
 
 La modalidad es Survival con Mods, los comandos, y todos los detalles serán anunciados en otro post que mas adelante será publicado.
 
-¿Qué pasará con el survival vanilla (Frystcraft1.13.2)? ¿Cerrará? ¿Actualizarán?
+**¿Qué pasará con el survival vanilla (Frystcraft1.13.2)? ¿Cerrará? ¿Actualizarán?**
 
 De momento seguirá activo, se le dará mantenimiento, todo seguirá igual, no cambiara nada. A lo mucho disminuirá un poco la atención (pero se seguirá dando soporte). Seguiremos manteniendo el servidor mientras podamos y nos apoyen.
 
