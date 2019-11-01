@@ -1,9 +1,8 @@
-Buenas Usuarios
-
 El servidor de Ghround cuenta con una variedad de contenido, para una mejor experiencia es recomendable conocer algunos de los diversos comandos que actualmente existen, entre ellos se encuentran:
 
 
-Canales de comunicación
+
+**Canales de comunicación**
 Existen diversos canales que nos permitirá hablar con otros usuario, cada uno con una diferente función.
 
 /privado: Hablar con los usuarios cercanos (en un radio 120 bloques)
@@ -14,12 +13,15 @@ Existen diversos canales que nos permitirá hablar con otros usuario, cada uno c
 /r <mensaje> : Responder al último mensaje recibido o enviado.
 
 
-Comandos de Ayuda:
+
+**Comandos de Ayuda:**
 
 /helpop <motivo> : Solicitar ayuda al Staff, es importante mencionar el motivo o la duda. Una vez contacte a un staff, comuníquese mediante /msg, /r, /privado.
 
 
-Correo
+
+**Correo**
+
 Permite mandar un mensaje a un usuario, no es necesario que este conectado. Los mensajes se van almacenando, permitiendo leerlo en cualquier momento.
 
 /correo enviar <usuario> <mensaje> : Enviar un mensaje al un usuario
@@ -28,7 +30,7 @@ Permite mandar un mensaje a un usuario, no es necesario que este conectado. Los 
 
 
 
-Comandos de Tele-Transportación
+**Comandos de Tele-Transportación**
 Comandos que nos permite ir a diversos puntos, lugares o zonas en especifico o aleatorio.
 
 /spawn : Ir al Spawn
@@ -37,7 +39,7 @@ Comandos que nos permite ir a diversos puntos, lugares o zonas en especifico o a
 
 
 
-Comandos de Protección
+**Comandos de Protección**
 El servidor survival del servidor es libre, siendo el único limite tu imaginación, para ello objetos tales como Cofres (principalmente), hornos, entre otros objetos. Algunos se protegen automáticamente, mientras que otros es necesario usar un comando.
 
 /res 
@@ -45,7 +47,8 @@ El servidor survival del servidor es libre, siendo el único limite tu imaginaci
 Recomendación: Pon tus objetos de alto valor en un lugar seguro, aunque se cuente con la protección de residence, algunos mods pueden ignorar esa protección.
 
 
-Otros comandos
+
+**Otros comandos**
 
 /hat : Usa el item en mano como sombrero.
 /money : Ver cuanto dinero dispones
