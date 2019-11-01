@@ -1,4 +1,4 @@
-¡Bienvenido a la Wiki de Ghround!
+# ¡Bienvenido a la Wiki de Ghround!
 
 
 **IP:** frystcraft.com:25575
