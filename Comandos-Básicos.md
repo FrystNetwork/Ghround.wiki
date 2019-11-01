@@ -31,7 +31,9 @@ _/helpop <motivo> :_ Solicitar ayuda al Staff, es importante mencionar el motivo
 Permite mandar un mensaje a un usuario, no es necesario que este conectado. Los mensajes se van almacenando, permitiendo leerlo en cualquier momento.
 
 _/correo enviar <usuario> <mensaje> :_ Enviar un mensaje al un usuario
+
 _/correo leer <numero> :_ Leer tus correos
+
 _/correo eliminar :_ Eliminar todos los correo recibidos
 
 
@@ -40,7 +42,9 @@ _/correo eliminar :_ Eliminar todos los correo recibidos
 Comandos que nos permite ir a diversos puntos, lugares o zonas en especifico o aleatorio.
 
 _/spawn :_ Ir al Spawn.
+
 _/warp <nombre>:_ Permite ir tele-transportarse a una warp.
+
 _/res rtp :_ Permite transportarte a un lugar aleatorio, tiene un costo de 1 nexo (usar con precaución).
 
 
@@ -57,7 +61,9 @@ Recomendación: Pon tus objetos de alto valor en un lugar seguro, aunque se cuen
 **Otros comandos**
 
 _/hat :_ Usa el item en mano como sombrero.
+
 _/money :_ Ver cuanto dinero dispones
+
 _/money pay <usuario> <cantidad> :_ Pagar a un usuario, una determinada cantidad de dinero.
 
 
