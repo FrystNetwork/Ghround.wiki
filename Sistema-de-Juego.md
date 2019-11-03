@@ -1,14 +1,18 @@
-Ghround es servidor de minecraft en la modalidad de survival 1.7.10 usando mods de forge. Actualmente cuenta con diversos cosas, entre ellos estan:
+Ghround es servidor de minecraft en la modalidad de survival 1.7.10 usando mods de forge. Actualmente cuenta con diversos cosas, entre ellos están:
+
+## Mods
+
+El servidor cuenta con un ModPack con varios mods completos y de diversas temáticas, que permitirán al jugador desarrollar su survival de diferente forma. Este servidor tiene dos principales enfoques Tecnología y Magia cada uno con sus ventajas y desventajas, solo es cuestión del jugador el que camino elegir. Los mods abarcan desde Tecnología, Magia, Brujería, Decoración, Biomas, Utilidades, Comida, Construcción, y algunas completos/auténticos con nuevas dimensiones, mobs, bloques, items, mecánicas nuevas y entre otras cosas más.
 
 ## Eventos:
 
-Los eventos son una serie de minijuegos organizados por el staff, en la cual se competira contra otros jugadores y de acuerdo al staff que lo organice se brindara un premio al ganador(a). Los eventos se realizarán eventos cada cierto tiempo, siempre y cuando se cumpla ciertos requisitos (ej: Cantidad de Jugadores y disponibilidad del Staff o Zona del Evento).
+Los eventos son una serie de minijuegos organizados por el staff, en la cual se competirá contra otros jugadores y de acuerdo al staff que lo organice se brindara un premio al ganador(a). Los eventos se realizarán eventos cada cierto tiempo, siempre y cuando se cumpla ciertos requisitos (ej: Cantidad de Jugadores y disponibilidad del Staff o Zona del Evento).
 
 ## Protección:
 
 El servidor cuenta con dos sistema de protección:
 
-Residence: brindara protección básica para todos los mundos, sin embargo esta no lo logra abarcar un protección completa, es usada principalmente en el mundo normal, nether, end, eldrich, aether, entre otras dimensiones de los mods,siendo esta protección para minibases distruibuidas en todo el mapa.
+Residence: brindara protección básica para todos los mundos, sin embargo esta no lo logra abarcar un protección completa, es usada principalmente en el mundo normal, nether, end, eldrich, aether, entre otras dimensiones de los mods, siendo esta protección para minibases distribuidas en todo el mapa.
 
 PlotSquared: este es usado en un solo mundo, este tipo de protección abarca una protección mas completa a comparación del residence.
 
@@ -16,7 +20,7 @@ PlotSquared: este es usado en un solo mundo, este tipo de protección abarca una
 
 Normal/Nether/The End: Es el mundo para conseguir recursos básicos, crear portales, crear minibases por el mapa usando residence, todo lo básico o esencial. Aquí esta permitido usar ciertos objetos que en otro mundo esta bloqueado por motivos de seguridad.
 
-Dimenciones de los Mods: Son mundos que crea el mismo mods en donde se proda encontrar una diversidad de contenido (mobs, bloques, recursos, etc)
+Dimensiones de los Mods: Son mundos que crea el mismo mods en donde se podrá encontrar una diversidad de contenido (mobs, bloques, recursos, etc)
 
 Mundo de Parcelas: en este mundo esta la base principal o casa, aquí estarán bloqueado ciertos objetos con motivos de seguridad. El residence aquí estará deshabilitado ya que se cuenta con la protección de PlotSquared.
 
@@ -34,6 +38,7 @@ De momento la forma de ganador más dinero (nexos) son de la siguientes formas:
 * Ganando eventos.
 * Realizando algunas misiones (próximamente).
 * ...
+
 
 
 Misiones: De momento aún están por desarrollarse.
