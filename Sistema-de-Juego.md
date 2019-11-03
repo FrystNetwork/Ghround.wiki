@@ -4,6 +4,10 @@ Ghround es servidor de minecraft en la modalidad de survival 1.7.10 usando mods 
 
 El servidor cuenta con un ModPack con varios mods completos y de diversas temáticas, que permitirán al jugador desarrollar su survival de diferente forma. Este servidor tiene dos principales enfoques Tecnología y Magia cada uno con sus ventajas y desventajas, solo es cuestión del jugador el que camino elegir. Los mods abarcan desde Tecnología, Magia, Brujería, Decoración, Biomas, Utilidades, Comida, Construcción, y algunas completos/auténticos con nuevas dimensiones, mobs, bloques, items, mecánicas nuevas y entre otras cosas más.
 
+## Roles
+
+Gracias a los mods el jugador puede desempeñar diversos roles, desde un Brujos, Thaumaturgo, un Inginiero en tecnología, un Explorador, experto en x mods, incluso varios roles al mismo tiempo. Pero... ¿Cual sera la principal?
+
 ## Eventos:
 
 Los eventos son una serie de minijuegos organizados por el staff, en la cual se competirá contra otros jugadores y de acuerdo al staff que lo organice se brindara un premio al ganador(a). Los eventos se realizarán eventos cada cierto tiempo, siempre y cuando se cumpla ciertos requisitos (ej: Cantidad de Jugadores y disponibilidad del Staff o Zona del Evento).
@@ -39,7 +43,9 @@ De momento la forma de ganador más dinero (nexos) son de la siguientes formas:
 * Realizando algunas misiones (próximamente).
 * ...
 
+Tiendas
 
+Las tiendas aún están por desarrollarse, principalmente nuestro objetivo es que los usuarios muevan la economía, es decir ellos mismos comercialicen entre sí, evitando sacar cosas fuera del survival como tal, la AdminShop que será principalmente para obtener algunos artículos bajo ciertas condiciones u obtener algo de dinero a cambio, la AdminShop no plantea sustituir las tiendas de los usuarios, es decir siempre sus precios serán muy bajos para vender y para comprar cosas serán muy caros. 
 
 Misiones: De momento aún están por desarrollarse.
 
