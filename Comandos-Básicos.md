@@ -23,7 +23,9 @@ _/r <mensaje>:_ Responder al último mensaje recibido o enviado.
 ## **Comandos de Ayuda:**
 
 _/helpop <motivo> :_ Solicitar ayuda al Staff, es importante mencionar el motivo o la duda. Una vez contacte a un staff, comuníquese mediante /msg, /r, /privado.
-
+_/info :_ Muestra información útil del servidor 
+_/rules :_ Muestra la reglas del servidor
+_/list :_ Muestra los jugadores en linea.
 
 
 ## **Correo**
@@ -67,15 +69,23 @@ _/p home :_ ir a tú parcela
 
 Recomendación: Pon tus objetos de alto valor en un lugar seguro, aunque se cuente con la protección de residence, algunos mods pueden ignorar esa protección.
 
-
-
-## **Otros comandos**
-
-_/hat :_ Usa el item en mano como sombrero.
+## Economía 
 
 _/money :_ Ver cuanto dinero dispones
 
 _/money pay <usuario> <cantidad> :_ Pagar a un usuario, una determinada cantidad de dinero.
 
+_/pay <jugador> <cantidad> :_ Otra forma de pagar a un usuario un determinada cantidad de dinero.
+
+
+_/ :_
+
+## **Otros comandos**
+
+_/hat :_ Usa el item en mano como sombrero.
+
+_/suicide :_ Use esta opción solo cuando sienta que ha perdido la fé/esperanza en la vida.
+
+_/ :_
 
 Esta lista contiene la mayoría de los comandos disponibles para los usuarios. Puede ser modificada sin previo aviso según corresponda. Saludos.
