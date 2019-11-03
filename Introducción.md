@@ -35,7 +35,7 @@ Es muy probable que se realice un reinicio, pero eso no significa que se pierda 
 
 **¿Como se juega? ¿Cuales son los comandos? ¿Que modalidad es? ¡Que alguien me explique!**
 
-La modalidad es Survival con Mods, los comandos, y todos los detalles serán anunciados en otro post que mas adelante será publicado.
+La modalidad es Survival con Mods, los comandos y todos los detalles las puedes encontrar en las secciones  [Introducción](https://github.com/FrystNetwork/Ghround/wiki/Introducci%C3%B3n), [Sistema de Juego](https://github.com/FrystNetwork/Ghround/wiki/Sistema-de-Juego), [Comandos Básicos](https://github.com/FrystNetwork/Ghround/wiki/Comandos-B%C3%A1sicos), [Normativa General](https://github.com/FrystNetwork/Ghround/wiki/Normativa-General), ubicadas en el lado derecho.
 
 **¿Qué pasará con el survival vanilla (Frystcraft1.13.2)? ¿Cerrará? ¿Actualizarán?**
 
