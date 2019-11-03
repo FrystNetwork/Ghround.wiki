@@ -30,7 +30,7 @@ Mundo de Parcelas: en este mundo esta la base principal o casa, aquí estarán b
 
 ## Clanes
 
-El sistema de clanes usado es mediante el SimpleClans, un clan es un organización compuesta por varios jugadores, con diversos objetivos (según el lider), siendo el principal el PVP. La cual tendrá una base usando el Residence o en el mundo de Parcelas con el PlotSquared.
+El sistema de clanes usado es mediante el SimpleClans, un clan es un organización compuesta por varios jugadores, con diversos objetivos (según el lider), siendo el principal el PVP. Puedes formar el tuyo, aliarte con otro clan o declarar la guerra. Tendrá una base usando el Residence cualquier dimensión excepto el mundo de Parcelas por el momento.
 
 ## Economía
 
