@@ -52,7 +52,18 @@ _/res rtp :_ Permite transportarte a un lugar aleatorio, tiene un costo de 1 nex
 ## **Comandos de Protección**
 El servidor survival del servidor es libre, siendo el único limite tu imaginación, para ello objetos tales como Cofres (principalmente), hornos, entre otros objetos. Algunos se protegen automáticamente, mientras que otros es necesario usar un comando.
 
-_/res :_ 
+_/res :_
+_/res select vert :_ expandir el área seleccionado hasta el último bloque de arriba y abajo (0-255)
+_/res select size :_ ver las dimensiones del área seleccionada.
+_/res create <nombre> :_ crear la residencia
+_/res tpset :_ Importante ejecutar este comando, si no quieres morir en el vació.
+_/res pset <Usuario> :_ Dar permisos a otros usuarios de la residencia.
+
+_/ :_ crear un residencia 
+_/p :_
+_/p claim :_ reclamar una parcela
+_/o info :_ ver la información de la parcela.
+_/p home :_ ir a tú parcela
 
 Recomendación: Pon tus objetos de alto valor en un lugar seguro, aunque se cuente con la protección de residence, algunos mods pueden ignorar esa protección.
 
