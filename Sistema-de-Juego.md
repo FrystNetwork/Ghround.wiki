@@ -1,1 +1,41 @@
-Ghround es servidor de minecraft survival 1.7.10 con mods de forge
+Ghround es servidor de minecraft en la modalidad de survival 1.7.10 usando mods de forge. Actualmente cuenta con diversos cosas, entre ellos estan:
+
+## Eventos:
+
+Los eventos son una serie de minijuegos organizados por el staff, en la cual se competira contra otros jugadores y de acuerdo al staff que lo organice se brindara un premio al ganador(a). Los eventos se realizarán eventos cada cierto tiempo, siempre y cuando se cumpla ciertos requisitos (ej: Cantidad de Jugadores y disponibilidad del Staff o Zona del Evento).
+
+## Protección:
+
+El servidor cuenta con dos sistema de protección:
+
+Residence: brindara protección básica para todos los mundos, sin embargo esta no lo logra abarcar un protección completa, es usada principalmente en el mundo normal, nether, end, eldrich, aether, entre otras dimensiones de los mods,siendo esta protección para minibases distruibuidas en todo el mapa.
+
+PlotSquared: este es usado en un solo mundo, este tipo de protección abarca una protección mas completa a comparación del residence.
+
+## Mundos
+
+Normal/Nether/The End: Es el mundo para conseguir recursos básicos, crear portales, crear minibases por el mapa usando residence, todo lo básico o esencial. Aquí esta permitido usar ciertos objetos que en otro mundo esta bloqueado por motivos de seguridad.
+
+Dimenciones de los Mods: Son mundos que crea el mismo mods en donde se proda encontrar una diversidad de contenido (mobs, bloques, recursos, etc)
+
+Mundo de Parcelas: en este mundo esta la base principal o casa, aquí estarán bloqueado ciertos objetos con motivos de seguridad. El residence aquí estará deshabilitado ya que se cuenta con la protección de PlotSquared.
+
+## Clanes
+
+El sistema de clanes usado es mediante el SimpleClans, un clan es un organización compuesta por varios jugadores, con diversos objetivos (según el lider), siendo el principal el PVP. La cual tendrá una base usando el Residence o en el mundo de Parcelas con el PlotSquared.
+
+## Economía
+
+La moneda del servidor es el Nexo(s), con la cual se podrá comprar diversos objetos con otros jugadores mediante intercambios. Además de crear una tienda usando un cofre y un letrero para vender/comprar objetos a otros jugadores. 
+De momento la forma de ganador más dinero (nexos) son de la siguientes formas:
+* Comercializando con otros usuarios
+* Vendiendo objetos en la AdminShop (próximamente)
+* Votando por el servidor (próximamente)
+* Ganando eventos.
+* Realizando algunas misiones (próximamente).
+* ...
+
+
+Misiones: De momento aún están por desarrollarse.
+
+
