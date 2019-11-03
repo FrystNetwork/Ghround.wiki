@@ -6,7 +6,7 @@ El servidor cuenta con un ModPack con varios mods completos y de diversas temát
 
 ## Roles
 
-Gracias a los mods el jugador puede desempeñar diversos roles, desde un Brujos, Thaumaturgo, un Ingeniero en tecnología, un Explorador, experto en x mods, incluso varios roles al mismo tiempo. Pero... ¿Cual sera la principal?
+Gracias a los mods el jugador puede desempeñar diversos roles, desde un Brujos, Thaumaturgo, un Ingeniero en tecnología, un Explorador, experto en x mods, incluso varios roles al mismo tiempo. **¿Cual sera tú rol principal en la comunidad?**
 
 ## Eventos:
 
