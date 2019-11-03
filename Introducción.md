@@ -1,6 +1,6 @@
-Después de un largo tiempo de trabajo, por fin se ha logrado obtener unos avances significativos relacionados a un servidor de Mods (anteriormente sugerido). Ahora podran entrar al servidor que actualmente esta en Modo de Prueba.
+Después de un largo tiempo de trabajo, por fin se ha logrado obtener unos avances significativos relacionados a un servidor de Mods (anteriormente sugerido). Ahora podrán entrar al servidor que actualmente esta fase **Alpha**.
 
-## Ghround (Survival 1.7.10 con Mods)
+## Ghround (Survival 1.7.10 con Mods) Alpha
 
 **Instalación y ModPack :** https://github.com/FrystNetwork/Souldar ... el-ModPack
 
@@ -24,6 +24,10 @@ Algunos de los trabajos realizados durante su desarrollo hasta su apertura son:
 Actualmente, de las múltiples pruebas realizadas, solo se han logrado obtener los datos por uno/dos jugadores, la cual no es suficiente para mejorarlo. Motivo por el cual se ha decidido abrirlo en Modo de Prueba, con el fin de obtener más datos/información útil que nos ayude a mejorarlo.
 
 ## Información adicional
+
+**¿A que se refieren con fase Alpha?**
+
+Nos referimos a que el servidor actualmente esta en una versión en la cual es posible que hayan varios problemas por solucionar o sea inestable. Desde antes de su apertura, se han hecho múltiples Test con la finalidad de detectar esos problemas y los que teóricamente fuesen posibles, las cuales mostraron errores mínimos, sin embargo creemos que esos test solo cubren algunas cosas o pequeña parte, por lo que esperamos que hayan otras cosas que aún este fuera de nuestro conocimiento. Actualmente está abierto con la finalidad de detectar esos errores y tomar acciones o alternativas de solución ante ello.
 
 **¿Se reiniciara el servidor? ¿Nuestro progreso que hagamos en el servidor de mods se perderá?**
 
