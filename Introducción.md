@@ -2,7 +2,7 @@ Después de un largo tiempo de trabajo, por fin se ha logrado obtener unos avanc
 
 ## Ghround (Survival 1.7.10 con Mods) Alpha
 
-**Instalación y ModPack :** https://github.com/FrystNetwork/Souldar ... el-ModPack
+**Instalación y ModPack :** https://github.com/FrystNetwork/Ghround/wiki/Instalaci%C3%B3n-del-ModPack
 
 **IP:** frystcraft.com:25575
 
